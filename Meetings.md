@@ -1,6 +1,7 @@
 Welcome to the SOEN-341---Software-Process wiki!
 
 ### **Meeting #1 - January 22 2020 at 2:30PM:**
+Attendance: Amneet Singh, Mohamed Amine Kihal, Muhamad Nurie, Neerujah Ledchumanan, Vithura Muthiah, Yasaman Fahm
 
 Topics discussed: 
 * Get familiar with all team members
@@ -35,6 +36,7 @@ Topics discussed:
 ***
 
 ### **Meeting #2 - January 29 2020 at 3:00PM:**
+Attendance: Amneet Singh, Mohamed Amine Kihal, Muhamad Nurie, Neerujah Ledchumanan, Vithura Muthiah, Yasaman Fahm
 
 Topics discussed: 
 * Test GitHub
