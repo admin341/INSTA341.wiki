@@ -44,3 +44,12 @@ Topics discussed:
        everyone was comfortable using GitHub with the command prompt.
      * We created various branches to later try to merge them (for testing purposes).
 * We started to create the readme page (not completed yet).
+
+
+***
+
+### **Meeting #3 - February1 2020 at 10:00AM-1:00PM:**
+Attendance: Neerujah Ledchumanan, Vithura Muthiah, Yasaman Fahm
+
+Topics discussed:
+* Deadlines for next sprint
