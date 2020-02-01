@@ -1,4 +1,4 @@
-Welcome to the SOEN-341---Software-Process wiki!
+Welcome to the INSTA341!
 
 ### **Meeting #1 - January 22 2020 at 2:30PM-5:00PM:**
 Attendance: Amneet Singh, Mohamed Amine Kihal, Muhamad Nurie, Neerujah Ledchumanan, Vithura Muthiah, Yasaman Fahm
