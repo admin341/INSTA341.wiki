@@ -43,13 +43,30 @@ Topics discussed:
      * We all worked tried to try to pull and push files on GitHub (for practices purposes) in order to make sure that 
        everyone was comfortable using GitHub with the command prompt.
      * We created various branches to later try to merge them (for testing purposes).
-* We started to create the readme page (not completed yet).
+* We started to create the readme.md page (not completed yet).
 
 
 ***
+### **Meeting #3 - January 30 2020 at 4:00AM-10:00PM:**
+Attendance: Mohamed Amine Kihal, Neerujah Ledchumanan, Yasaman Fahm
 
-### **Meeting #3 - February1 2020 at 10:00AM-1:00PM:**
+Topics discussed: 
+* Practicing GitHub
+     * Test pull requests, creating test branches, etc
+* Comparing what we currently have on the repository with the grading scheme
+     * Make sure we respected the grading scheme 
+
+
+***
+### **Meeting #4 - February 1 2020 at 10:00AM-2:00PM:**
 Attendance: Neerujah Ledchumanan, Vithura Muthiah, Yasaman Fahm
 
 Topics discussed:
 * Deadlines for next sprint
+* Create a Meetings.md file to keep track of the changes on the Wiki Meetings page
+* Research how to commit messages
+* Understand on how to commit and pull properly 
+      * With issue number, with an assignee and a label for commit
+      * Pull request should always have a review
+* Record the sprint braistorm
+* Make an issue that contains the rule in order to make sure that everyone remembers the basic elements of commit
