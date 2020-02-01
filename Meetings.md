@@ -66,7 +66,7 @@ Topics discussed:
 * Create a Meetings.md file to keep track of the changes on the Wiki Meetings page
 * Research how to commit messages
 * Understand on how to commit and pull properly 
-      * With issue number, with an assignee and a label for commit
-      * Pull request should always have a review
+  * With issue number, with an assignee and a label for commit
+  * Pull request should always have a review
 * Record the sprint braistorm
 * Make an issue that contains the rule in order to make sure that everyone remembers the basic elements of commit
