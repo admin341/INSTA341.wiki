@@ -70,3 +70,15 @@ Topics discussed:
   * Pull request should always have a review
 * Record the sprint braistorm
 * Make an issue that contains the rule in order to make sure that everyone remembers the basic elements of commit
+
+
+
+***
+### **Meeting #5 - February 3 2020 at $4:30PM-5:30PM:**
+Attendance: Neerujah Ledchumanan, Muhamad Nurie, Yasaman Fahm  
+
+Topics discussed:
+* Tutorial on the user_registration files
+* Planning on what needs to be completed for regular team meeting on Wednesday 
+* Scheduled in two more meetings in addition to original team meeting 
+* Learned how to connect html pages and overall discussion about initial layout of the homepage 
