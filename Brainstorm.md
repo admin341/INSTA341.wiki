@@ -14,3 +14,22 @@
 * Write few lines of codes for last core feature
   * Follow
 
+## **Ideas for Sprint 3** 
+
+### For February 14 2020: 
+
+**Front end team:** 
+* Create Buttons
+  * Linking pages: login page and home page
+  * Display button for counter
+
+**Back end team:** 
+* Counter needs to be created to track the amount of likes
+* Sub user stories are implemented 
+  * Unfollow 
+     * Still deciding whether it will be the same button as follow or a separate button 
+* Additional Features Ideas 
+  * Send a direct message to an account that the user is already following
+
+
+
