@@ -30,6 +30,8 @@
      * Still deciding whether it will be the same button as follow or a separate button 
 * Additional Features Ideas 
   * Send a direct message to an account that the user is already following
-
+  * Be able to delete your own posts.
+  * Have moderator accounts able to delete any comment and posts.
+  * Add a profile picture to a user profile.
 
 
