@@ -82,3 +82,13 @@ Topics discussed:
 * Planning on what needs to be completed for regular team meeting on Wednesday 
 * Scheduled in two more meetings in addition to original team meeting 
 * Learned how to connect html pages and overall discussion about initial layout of the homepage 
+
+***
+### **Meeting #6 - February 5 2020 at $5:00PM-5:45PM:**
+Attendance: Muhamad Nurie, Mohamed Amine Kihal  
+
+Topics discussed:
+* Tutorial on the post_pictures files.
+* Discussion on the characteristics of the first core feature that was implemented; improvements proposed.
+* Discussion on implementation of the second core feature i.e. commenting.
+* Scheduled a meeting involving backend members on how to integrate the two core features.
