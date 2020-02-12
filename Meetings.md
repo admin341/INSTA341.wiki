@@ -72,9 +72,8 @@ Topics discussed:
 * Make an issue that contains the rule in order to make sure that everyone remembers the basic elements of commit
 
 
-
 ***
-### **Meeting #5 - February 3 2020 at $4:30PM-5:30PM:**
+### **Meeting #5 - February 3 2020 at 4:30PM-5:30PM:**
 Attendance: Neerujah Ledchumanan, Muhamad Nurie, Yasaman Fahm  
 
 Topics discussed:
@@ -83,8 +82,9 @@ Topics discussed:
 * Scheduled in two more meetings in addition to original team meeting 
 * Learned how to connect html pages and overall discussion about initial layout of the homepage 
 
+
 ***
-### **Meeting #6 - February 5 2020 at $5:00PM-5:45PM:**
+### **Meeting #6 - February 5 2020 at 5:00PM-5:45PM:**
 Attendance: Muhamad Nurie, Mohamed Amine Kihal  
 
 Topics discussed:
@@ -92,3 +92,16 @@ Topics discussed:
 * Discussion on the characteristics of the first core feature that was implemented; improvements proposed.
 * Discussion on implementation of the second core feature i.e. commenting.
 * Scheduled a meeting involving backend members on how to integrate the two core features.
+
+
+***
+### **Meeting #7 - February 12 2020 at 1:30PM-8:30PM
+Attendance: Amneet Singh, Mohamed Amine Kihal, Muhamad Nurie, Neerujah Ledchumanan, Vithura Muthiah, Yasaman Fahm
+
+Topics discussed:
+* CI 
+* Comparing what we currently have on the repository with the grading scheme
+  * Make sure we respected the grading scheme 
+* Created labels 
+  * Made sure all issues are labeled and assigned to someone
+* Plan for next sprint
