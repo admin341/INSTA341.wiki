@@ -105,3 +105,8 @@ Topics discussed:
 * Created labels 
   * Made sure all issues are labeled and assigned to someone
 * Plan for next sprint
+* informed the team about the third feature - follow 
+  * discussed about how to implement the feature 
+
+
+  
