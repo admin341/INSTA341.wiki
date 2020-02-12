@@ -39,17 +39,17 @@
 ### For February 12 2020: 
 
 **POST + CAPTION** 
-	* User can only post a picture that is in following format: JPG, TIF or PNG. (2)
-	* Fix layout and resize picture to fit layout of post and picture. (1)
-        * Picture posted should be clickable with a mouse. (1)
+* User can only post a picture that is in following format: JPG, TIF or PNG. (2)
+* Fix layout and resize picture to fit layout of post and picture. (1)
+* Picture posted should be clickable with a mouse. (1)
 
-**FOLLOW** 
-	* Whoever you follow, you can unfollow. (7)
-        * You can follow anyone as long as you are logged in as a user. (2)
+**FOLLOW**
+* Whoever you follow, you can unfollow. (7)
+* You can follow anyone as long as you are logged in as a user. (2)
 
 **COMMENT** 
-        * Comment block is the same size as the picture's width. (1)
-	* Adding the use of emojis in comment section. (7)
-	* Comments are displayed in order of most recent comment. (4)
-        * Username displayed once comment has been added. (2)
+* Comment block is the same size as the picture's width. (1)
+* Adding the use of emojis in comment section. (7)
+* Comments are displayed in order of most recent comment. (4)
+* Username displayed once comment has been added. (2)
 
