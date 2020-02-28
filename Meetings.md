@@ -105,8 +105,46 @@ Topics discussed:
 * Created labels 
   * Made sure all issues are labeled and assigned to someone
 * Plan for next sprint
-* informed the team about the third feature - follow 
+* Informed the team about the third feature - follow 
   * discussed about how to implement the feature 
+
+
+***
+### **Meeting #8 - February 26 2020 at 11:00PM-3:00PM
+Attendance: Neerujah Ledchumanan, Yasaman Fahm
+
+Topics discussed:
+* Styling pages and fixing resizing issue
+  * Registration page has been styled according to the chosen theme 
+  * Added navbar that includes several buttons 
+      * Search bar + button : **one of the additional features**
+      * Login and Logout buttons 
+* Learning from the mistakes made for sprint 2
+  * Take into consideration that all pull requests need a reviewer
+* Functionalities of core features are working 
+  * Backend have tested and completed core features : post, comment and follow 
+
+
+***
+### **Meeting #9 - February 28 2020 at 9:15PM-12:00PM
+Attendance: Neerujah Ledchumanan, Vithura Muthiah
+
+Topics discussed:
+* Grading Scheme for Sprint 3
+  * Make lists today for next week
+  * Document and organize lists in the appropriate page in Wiki Tab 
+      * List the additional features 
+      * Acceptance test lists for core features 
+* Update Navbar on homepage : Delete login button and keep logout 
+      * Realized the redundancy in having login button when a user is already logged in
+* Learning from the mistakes made for sprint 2
+  * Take into consideration that all pull requests need a reviewer
+* Functionalities of core features are working 
+  * Backend have tested and completed core features
+  * Acceptance tests need to be created at the beginning of next week [before wednesday] 
+
+
+
 
 
   
