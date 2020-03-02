@@ -53,3 +53,8 @@
 * Comments are displayed in order of most recent comment. (4)
 * Username displayed once comment has been added. (1)
 
+### For March 2nd 2020: 
+**SEARCH BAR + BUTTON**
+* Search for other accounts using respective usernames 
+* User has a history of all the users they've searched 
+
