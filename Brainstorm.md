@@ -55,6 +55,6 @@
 
 ### For March 2nd 2020: 
 **SEARCH BAR + BUTTON**
-* Search for other accounts using respective usernames 
-* User has a history of all the users they've searched 
+* Search for other accounts using respective usernames. (7) 
+* User has a history of all the users they've searched. (4)
 
