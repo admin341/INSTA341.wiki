@@ -144,7 +144,13 @@ Topics discussed:
   * Acceptance tests need to be created at the beginning of next week [before wednesday] 
 
 
+***
+### **Meeting #10 - March 4th 2020 at 2:00PM-6:00PM
+Attendance: Vithura Muthiah, Yasaman Fahm, Amneet Singh, Muhamad Nurie
 
+Topics discussed:
+* Reviewed Grading Scheme for Sprint 3 to check if everything was complete
+  * Make lists today for next week
 
 
   
