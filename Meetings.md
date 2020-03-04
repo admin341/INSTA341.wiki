@@ -150,7 +150,15 @@ Attendance: Vithura Muthiah, Yasaman Fahm, Amneet Singh, Muhamad Nurie
 
 Topics discussed:
 * Reviewed Grading Scheme for Sprint 3 to check if everything was complete
-  * Make lists today for next week
+  * Checked the quality of code
+  * Checked our additional features
+  * Start the architecture diagram
+* Review and commit the front end code which includes:
+  * Search bar on the home page
+  * Styling of the logout page
+  * Registration page
+* Merge the code
+* Finalize the code for Sprint 3
 
 
   
