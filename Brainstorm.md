@@ -58,3 +58,11 @@
 * Search for other accounts using respective usernames. (7) 
 * User has a history of all the users they've searched. (4)
 
+**ADD EMOJIS ON CAPTIONS**
+* Story point: 4 
+* Risk factor: 5
+
+**VISIT A USER PROFILE**
+* Story point: 1 
+* Risk factor: 2
+
