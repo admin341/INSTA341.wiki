@@ -54,15 +54,20 @@
 * Username displayed once comment has been added. (1)
 
 ### For March 2nd 2020: 
+
+## **Task Breakdown for each additional user story and story points** 
+
 **SEARCH BAR + BUTTON**
-* Search for other accounts using respective usernames. (7) 
-* User has a history of all the users they've searched. (4)
+* Search for other accounts using respective usernames. (7) (Risk factor: 2)
+* User has a history of all the users they've searched. (4) (Risk factor: 1)
 
 **ADD EMOJIS ON CAPTIONS**
-* Story point: 4 
-* Risk factor: 5
+* Add emojis to Comment section and Post titles. (4) (Risk factor: 3)
+* Emojis not allowed in usernames. (2) (Risk factor: 2)
 
 **VISIT A USER PROFILE**
-* Story point: 1 
-* Risk factor: 2
+* Create a user profile page. (2) (Risk factor: 4)
+* The follow feature implementation will have to be majorly overhauled. (6) (Risk factor: 10)
+
+
 
