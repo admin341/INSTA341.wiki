@@ -69,5 +69,24 @@
 * Create a user profile page. (2) (Risk factor: 4)
 * The follow feature implementation will have to be majorly overhauled. (6) (Risk factor: 10)
 
+## **Listing the steps (in text) for a user story - Story is considered finished if no problems occur**
 
+**POST**
+1. Try to post
+2. If not logged in, redirected to login page.
+3. If logged in, display a form with titles and image fields.
+4. If the user leaves either of those blank, the post is not made.
+5. If both are filled out, the image is posted and all users can see it.
 
+**COMMENT**
+1. If logged in, be able to post the comment on detailed view of posts page.
+2. If comment box is blank, no action is taken.
+3. If user is logged in, and comment box has content, the comment is successfully posted.
+
+**FOLLOW**
+1. Be logged in.
+2. See a follow button if not already following a specific user.
+3. See an unfollow button if already following a specific user.
+4. Redirected to login page if trying to follow while logged out.
+5. Successfully able to follow by clicking the follow button and the relationship is saved. 
+6. Once unfollowing a specific user, their posts are no longer visible.
