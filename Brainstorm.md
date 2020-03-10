@@ -136,6 +136,7 @@ Scenario #1
 * Then I write the username I wish to follow in the search bar and click "Search"
 
 **LIKE BUTTON**
+
 Scenario #1
 ***
 * Given I'm in a role of a signed-in user
@@ -143,6 +144,7 @@ Scenario #1
 * Then I can click "Like" button and it will display the amount of likes next to the picture
 
 **VISIT A USER PROFILE**
+
 Scenario #1
 ***
 * Given I'm in a role of a signed-in user
