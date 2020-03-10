@@ -72,21 +72,55 @@
 ## **Listing the steps (in text) for a user story - Story is considered finished if no problems occur**
 
 **POST:**
-1. Try to post
-2. If not logged in, redirected to login page.
-3. If logged in, display a form with titles and image fields.
-4. If the user leaves either of those blank, the post is not made.
-5. If both are filled out, the image is posted and all users can see it.
+Scenario #1
+***
+Given I'm not a signed-in user
+When I try to post
+Then I am redirected to the "Login Page" 
+
+Scenario #2
+***
+Given I'm in a role of signed-in user 
+and I am directed to the "Post page"
+When I leave the form with either title or image field blank,
+Then the post is not made and an error message pops up according to the field that is left.
+
+Scenario #3
+***
+Given I'm in a role of signed-in user 
+and I am directed to the "Post page"
+When I have filled both the title and image field,
+Then the post has been made and only your followers will be able to see the post you've made
+
 
 **COMMENT:**
-1. If logged in, be able to post the comment on detailed view of posts page.
-2. If comment box is blank, no action is taken.
-3. If user is logged in, and comment box has content, the comment is successfully posted.
+Scenario #1
+***
+Given I'm in a role of signed-in user
+When I am done choosing my post and do not add a comment to my post
+Then error message "Comment can't be blank!" pops up on the screen
+
+Scenario #2
+***
+Given I'm in a role of signed-in user
+When I have filled the comment with content and click "comment"
+Then the comment is successfully posted with my username and respective date/time is indicated.
 
 **FOLLOW:**
-1. Be logged in.
-2. See a follow button if not already following a specific user.
-3. See an unfollow button if already following a specific user.
-4. Redirected to login page if trying to follow while logged out.
-5. Successfully able to follow by clicking the follow button and the relationship is saved. 
-6. Once unfollowing a specific user, their posts are no longer visible.
+Scenario #1
+***
+Given I'm in a role of a signed-in user
+If I do not already follow a specific user
+Then I see a "Follow" button on the navbar on the "User/Profile Page"
+Then I am successfully able to follow by clicking the follow button 
+And the relationship is saved
+
+Scenario #2
+***
+Given I'm in a role of a signed-in user
+If I do already follow a specific user
+Then I see an "Unfollow" button on the navbar on the "User/Profile Page"
+Once you are "unfollowing a user", their posts are not longer visible
+
+
+
