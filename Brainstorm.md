@@ -125,5 +125,31 @@ Scenario #2
 * Then I see an "Unfollow" button on the navbar on the "User/Profile Page"
 * Once you are "unfollowing a user", their posts are not longer visible
 
+## **Acceptance Tests for Additional Features**
+
+**SEARCH BAR + BUTTON**
+
+Scenario #1
+***
+* Given I'm in a role of a signed-in user
+* When I want to follow a specific user
+* Then I write the username I wish to follow in the search bar and click "Search"
+
+**LIKE BUTTON**
+Scenario #1
+***
+* Given I'm in a role of a signed-in user
+* When I view my follower's posts and like them 
+* Then I can click "Like" button and it will display the amount of likes next to the picture
+
+**VISIT A USER PROFILE**
+Scenario #1
+***
+* Given I'm in a role of a signed-in user
+* If I do not already follow a specific user
+* Then I see a "Follow" button on the navbar on the "User/Profile Page"
+* And I am directed to a Profile Page that includes the username and posts about the person I am following
+
+
 
 
