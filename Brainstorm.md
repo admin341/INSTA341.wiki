@@ -71,7 +71,7 @@
 
 ## **Acceptance Tests for Core Features**
 
-**POST:**
+**POST**
 
 Scenario #1
 ***
@@ -94,7 +94,7 @@ and I am directed to the "Post page"
 * Then the post has been made and only your followers will be able to see the post you've made
 
 
-**COMMENT:**
+**COMMENT**
 
 Scenario #1
 ***
@@ -108,7 +108,7 @@ Scenario #2
 * When I have filled the comment with content and click "comment"
 * Then the comment is successfully posted with my username and respective date/time is indicated.
 
-**FOLLOW:**
+**FOLLOW**
 
 Scenario #1
 ***
