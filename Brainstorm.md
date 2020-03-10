@@ -95,6 +95,7 @@ and I am directed to the "Post page"
 
 
 **COMMENT:**
+
 Scenario #1
 ***
 * Given I'm in a role of signed-in user
@@ -108,6 +109,7 @@ Scenario #2
 * Then the comment is successfully posted with my username and respective date/time is indicated.
 
 **FOLLOW:**
+
 Scenario #1
 ***
 * Given I'm in a role of a signed-in user
