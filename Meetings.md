@@ -177,8 +177,8 @@ Topics discussed:
 * Implement search bar + button [an additional feature]
   * Layout is a dropdown menu 
   * As the user is typing, the feature searches through different user names 
-      * case insensitive
-      * ability to search other users 
+      * Case insensitive
+      * Ability to search other users 
   
  
 
