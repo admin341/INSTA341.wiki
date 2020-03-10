@@ -72,6 +72,7 @@
 ## **Listing the steps (in text) for a user story - Story is considered finished if no problems occur**
 
 **POST:**
+
 Scenario #1
 ***
 * Given I'm not a signed-in user
