@@ -160,5 +160,26 @@ Topics discussed:
 * Merge the code
 * Finalize the code for Sprint 3
 
+### **Meeting #11 - March 6th 2020 at 2:00PM-5:00PM
+Attendance: Amneet Singh, Muhamad Nurie
+
+Topics discussed:
+* Implement profile page for each user [an additional feature]
+  * What is composed of
+  * Layout of the page
+* Architecture details like the model view controller
+* Changes to existing features in order to accommodate new additions: Follow feature 
+
+### **Meeting #12 - March 8th 2020 at 1:00PM-3:00PM
+Attendance: Amneet Singh, Muhamad Nurie
+
+Topics discussed:
+* Implement search bar + button [an additional feature]
+  * Layout is a dropdown menu 
+  * As the user is typing, the feature searches through different user names 
+      * case insensitive
+      * ability to search other users 
+  
+ 
 
   
