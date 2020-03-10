@@ -69,7 +69,7 @@
 * Create a user profile page. (2) (Risk factor: 4)
 * The follow feature implementation will have to be majorly overhauled. (6) (Risk factor: 10)
 
-## **Listing the steps (in text) for a user story - Story is considered finished if no problems occur**
+## **Acceptance Tests for Core Features**
 
 **POST:**
 
