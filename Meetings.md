@@ -185,7 +185,22 @@ Topics discussed:
   * As the user is typing, the feature searches through different user names 
       * Case insensitive
       * Ability to search other users 
-  
+
+ 
+***
+### **Meeting #13 - March 22nd 2020 at 6:00PM-7:00PM [on call]
+Attendance: Yasaman Fahm ,Neerujah Ledchumanan, Muhamad Nurie
+
+Topics discussed:
+* Naming convention: needed for both Sprint #4 evaluation and Report
+* Layout of the files and the organization of the directories
+* Deadlines
+      * Tuesday, March 24th 2020
+           * Team members have their own individual tasks to complete regarding code, documentation and/or storypoints
+           * Front end: display and aesthetics lacking 
+           * Organization of the files in GitHub and emphasizing the key files for the project
+* Started working on the slide show and report 
+      * some sections have been split up among the team members 
  
 
   
