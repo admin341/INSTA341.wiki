@@ -61,7 +61,7 @@
 * Search for other accounts using respective usernames. (7) (Risk factor: 2)
 * User has a history of all the users they've searched. (4) (Risk factor: 1)
 
-**ADD EMOJIS ON CAPTIONS**
+**LIKE FEATURE**
 * Add emojis to Comment section and Post titles. (4) (Risk factor: 3)
 * Emojis not allowed in usernames. (2) (Risk factor: 2)
 
