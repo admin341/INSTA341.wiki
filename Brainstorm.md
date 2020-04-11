@@ -36,37 +36,75 @@
 
 ## **Task Breakdown for each user story and story points** 
 
-### For February 12 2020: 
+### For February 12 2020 and Final Update on April 10 2020
 
-**POST + CAPTION** 
-* User can only post a picture that is in following format: JPG, TIF or PNG. (1)
-* Fix layout and resize picture to fit layout of post and picture. (1)
-* Picture posted should be clickable with a mouse. (1)
+**POST + CAPTION [25 points]** 
+* Frontend: 14
+  * Create login, logout, register pages (3)
+  * Create page to upload a picture (1)
+  * Create page when picture is posted (2) 
+  * Create and style homepage (5) 
+  * Styling of login, logout, register, post_form and post_detail pages (3)
+* Backend: 11 
+  * User registration (3)   
+  * User login/logout (1)
+  * User is able to post a picture with a title (4)
+  * Post is linked to the user in database (1)
+  * User can only post a picture that is in following format: JPG, TIF or PNG. (1)
+  * Test (1) 
 
-**FOLLOW**
-* Whoever you follow, you can unfollow. (7)
-* You can follow anyone as long as you are logged in as a user. (4)
+**FOLLOW [7 points]**
+* Frontend: 1 
+  * Follow button appears for non-followed users, and unfollow for followed users (1)
+* Backend: 6
+  * Users should be able to follow other users (2)
+  * Users should be able to unfollow users they are following (2)
+  * Users can’t follow themselves (1)
+  * Test (1)
 
-**COMMENT** 
-* Comment block is the same size as the picture's width. (1)
-* Comments are displayed in order of most recent comment. (4)
-* Username displayed once comment has been added. (1)
+**COMMENT [7 points]** 
+* Frontend: 3 
+  * Create comment page (1)
+  * Styling of the comment page (2)
+* Backend: 4 
+  * Able to post comments. (2) 
+  * Comments linked to post and users (1) (Risk factor: 2)
+  * Test (1) 
 
-### For March 2nd 2020: 
+
+### For March 2nd 2020 and Updated on April 10 2020 
 
 ## **Task Breakdown for each additional user story and story points** 
 
-**SEARCH BAR + BUTTON**
-* Search for other accounts using respective usernames. (7) (Risk factor: 2)
-* User has a history of all the users they've searched. (4) (Risk factor: 1)
+**SEARCH BAR + BUTTON [12 points]**
+* Frontend: 6 
+  * JS dropdown suggestions (2)
+  * Navbar and search button (4)
+* Backend: 6 
+  * Search for other accounts using respective usernames. (3) (Risk factor: 2) 
+  * User has suggestions (2) (Risk factor: 1) 
+  * Test (1) 
 
-**LIKE FEATURE**
-* Allows the users to "like" other users' posts. (4) (Risk factor: 3)
-* Counter is needed to track the number of likes received for every post. (2) (Risk factor: 2)
 
-**VISIT A USER PROFILE**
-* Create a user profile page. (2) (Risk factor: 4)
-* The follow feature implementation will have to be majorly overhauled. (6) (Risk factor: 10)
+**LIKE FEATURE [8 points]**
+* Frontend: (1)
+  * Like button under pictures and switches to unlike when a picture is liked (1)
+
+* Backend: 7
+  * Allows the users to "like" other users' posts. (4) (Risk factor: 3)
+  * Users should see total number of likes on posts (2) 
+  * Test (1) 
+
+
+**VISIT A USER PROFILE [10 points]**
+* Frontend: 4
+   * Design and styling of a user’s profile page (4)
+
+* Backend: 6 
+  * Create a user profile page (2) (Risk factor: 4)
+  * The follow feature implementation will have to be majorly overhauled. (3) (Risk factor: 10)
+  * Test (1)
+
 
 ## **Acceptance Tests for Core Features**
 
